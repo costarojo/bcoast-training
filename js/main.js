@@ -64,7 +64,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  window.addEventListener('scroll', updateActiveNavLink);
+  if (sections.length > 2) {
+    window.addEventListener('scroll', updateActiveNavLink);
+  }
 
   /* --------------------------------------------------------------------------
      4. FORMULARIO DE REGISTRO Y VALIDACIÓN JS

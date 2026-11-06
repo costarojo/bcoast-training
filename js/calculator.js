@@ -48,6 +48,11 @@ function formatPace(paceSecondsPerKm) {
  * Inicializa la funcionalidad de la calculadora
  */
 function initCalculator() {
+  // Salir limpiamente si no estamos en una página con calculadora
+  if (!document.getElementById('calcTimeForm')) {
+    return;
+  }
+
   // Elementos de cambio de modo (Tabs)
   const tabModeTime = document.getElementById('tabModeTime');
   const tabModePace = document.getElementById('tabModePace');
