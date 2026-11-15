@@ -44,15 +44,7 @@ proyecto/
 ├── css/
 │   └── style.css          # Estilos generales, layout, responsive y componentes
 ├── js/
-│   ├── calculator.js     # Lógica matemática de tiempos, ritmos y tabla de pasos
-│   └── main.js           # Navegación móvil, validaciones y control del formulario
-├── index.html            # Estructura principal de la web
-└── README.md             # Documentación técnica del proyecto
-```
-
----
-
-## 💻 Cómo Visualizarlo
-
-1. Abrir directamente el archivo `index.html` en cualquier navegador web moderno (Google Chrome, Mozilla Firefox, Microsoft Edge, Safari).
-2. O bien desplegarlo mediante cualquier servidor local (como *Live Server* en VSCode, *http-server* en Node, o servidores Apache/Nginx).
+│   ├── calculator.js      # Lógica matemática de tiempos, ritmos y tabla de pasos
+│   └── main.js            # Navegación móvil, validaciones y control del formulario
+├── index.html             # Estructura principal de la web
+└── README.md              # Documentación técnica del proyecto
