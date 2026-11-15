@@ -48,3 +48,10 @@ proyecto/
 │   └── main.js            # Navegación móvil, validaciones y control del formulario
 ├── index.html             # Estructura principal de la web
 └── README.md              # Documentación técnica del proyecto
+💻 Cómo Visualizarlo
+Abrir directamente el archivo index.html en cualquier navegador web moderno (Google Chrome, Mozilla Firefox, Microsoft Edge, Safari).
+
+O bien desplegarlo mediante cualquier servidor local (como Live Server en VSCode, http-server en Node, o servidores Apache/Nginx).
+
+## 🤝 Colaboradores
+Borja Costa: https://github.com/Bcoast84
