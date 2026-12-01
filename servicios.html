@@ -25,21 +25,47 @@
         <span>Bcoast <strong>Training</strong></span>
       </a>
 
-      <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Abrir menú de navegación" aria-expanded="false">
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-      </button>
-
       <nav class="main-nav" id="mainNav">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Inicio</a></li>
           <li><a href="quien-soy.html" class="nav-link">Quién Soy</a></li>
           <li><a href="servicios.html" class="nav-link active">Servicios</a></li>
           <li><a href="calculadora.html" class="nav-link highlight-link">Calculadora</a></li>
+          <li><a href="suscripcion.html" class="nav-link">Suscribirse</a></li>
           <li><a href="registro.html" class="nav-link btn btn-sm btn-primary">Registrarse</a></li>
         </ul>
       </nav>
+
+      <div class="nav-socials" aria-label="Redes sociales">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="nav-social-btn nav-social-instagram" aria-label="Instagram de Bcoast Training" title="Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/Bcoastt" target="_blank" rel="noopener noreferrer" class="nav-social-btn nav-social-facebook" aria-label="Facebook de Bcoast Training" title="Facebook">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </a>
+        <a href="https://www.strava.com/" target="_blank" rel="noopener noreferrer" class="nav-social-btn nav-social-strava" aria-label="Strava de Bcoast Training" title="Strava">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7.925 15.568h4.172"/>
+          </svg>
+        </a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="nav-social-btn nav-social-youtube" aria-label="YouTube de Bcoast Training" title="YouTube">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+        </a>
+      </div>
+
+      <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
     </div>
   </header>
 
@@ -49,7 +75,7 @@
       <div class="container">
         <div class="section-header text-center">
           <span class="badge badge-subtle">Programas de Entrenamiento</span>
-          <h2 class="section-title">Servicios que ofrezco</h2>
+          <h2 class="section-title">Servicios que ofrecemos</h2>
           <p class="section-subtitle">Para buscar cruzar la meta por primera vez como si persigues batir tu mejor marca personal.</p>
         </div>
 
@@ -71,7 +97,7 @@
               <li>Rutinas de fuerza y pliometría adaptadas</li>
               <li>Estrategia de ritmo para el día de carrera</li>
             </ul>
-            <a href="registro.html" class="service-link">Consultar programa &rarr;</a>
+            <a href="suscripcion.html?objetivo=5k" class="service-link">Suscribirme a este programa &rarr;</a>
           </div>
 
           <!-- Servicio 2 -->
@@ -93,7 +119,7 @@
               <li>Pautas de nutrición e hidratación pre y post entreno</li>
               <li>Ajustes ilimitados según tus sensaciones</li>
             </ul>
-            <a href="registro.html" class="service-link">Consultar programa &rarr;</a>
+            <a href="suscripcion.html?plan=rendimiento&objetivo=21k" class="service-link">Suscribirme a este programa &rarr;</a>
           </div>
 
           <!-- Servicio 3 -->
@@ -114,7 +140,7 @@
               <li>Estrategia milimétrica de geles y electrolitos</li>
               <li>Contacto directo por WhatsApp con tu entrenador</li>
             </ul>
-            <a href="registro.html" class="service-link">Consultar programa &rarr;</a>
+            <a href="suscripcion.html?plan=rendimiento&objetivo=42k" class="service-link">Suscribirme a este programa &rarr;</a>
           </div>
 
           <!-- Servicio 4 -->
@@ -135,8 +161,99 @@
               <li>Entrenamiento interválico de alta intensidad</li>
               <li>Máxima puntuación en el baremo oficial</li>
             </ul>
-            <a href="registro.html" class="service-link">Consultar programa &rarr;</a>
+            <a href="suscripcion.html?plan=elite&objetivo=oposicion" class="service-link">Suscribirme a este programa &rarr;</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes de Suscripción -->
+    <section class="section subscription-plans-section" id="planes-suscripcion">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="badge badge-accent">Tarifas y Suscripción</span>
+          <h2 class="section-title">Elige tu plan de entrenamiento mensual</h2>
+          <p class="section-subtitle">
+            Suscríbete sin permanencia al plan que mejor se adapte a tus objetivos. Ahorra un 15% con la modalidad trimestral.
+          </p>
+        </div>
+
+        <div class="billing-toggle-container">
+          <div class="billing-toggle" role="group" aria-label="Frecuencia de facturación">
+            <button type="button" class="billing-btn active" data-cycle="mensual">Pago Mensual</button>
+            <button type="button" class="billing-btn" data-cycle="trimestral">
+              Pago Trimestral
+              <span class="discount-pill">-15%</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="plans-grid">
+          <!-- Plan Base -->
+          <article class="plan-card" data-plan="base">
+            <span class="plan-tag">Iniciación &amp; 5K/10K</span>
+            <h3 class="plan-name">Plan Base</h3>
+            <p class="plan-tagline">Ideal para empezar con estructura, constancia y control de cargas.</p>
+            <div class="plan-price-block">
+              <div class="plan-price-row">
+                <span class="plan-amount">39 €</span>
+                <span class="plan-period">/ mes</span>
+              </div>
+              <span class="plan-billing-note">Facturación mensual · Sin permanencia</span>
+            </div>
+            <ul class="plan-features-list">
+              <li>Planificación mensual personalizada (5K / 10K)</li>
+              <li>Ajustes quincenales según tu evolución</li>
+              <li>Acceso a plataforma de seguimiento</li>
+              <li>Soporte directo por correo electrónico</li>
+            </ul>
+            <a href="suscripcion.html?plan=base&ciclo=mensual" class="btn btn-outline btn-block plan-cta-btn">Suscribirme al Plan Base</a>
+          </article>
+
+          <!-- Plan Rendimiento -->
+          <article class="plan-card plan-featured" data-plan="rendimiento">
+            <div class="service-badge-popular">Más Popular</div>
+            <span class="plan-tag">5K, 10K, 21K &amp; 42K</span>
+            <h3 class="plan-name">Plan Rendimiento</h3>
+            <p class="plan-tagline">Seguimiento semanal completo para batir tus marcas personales.</p>
+            <div class="plan-price-block">
+              <div class="plan-price-row">
+                <span class="plan-amount">59 €</span>
+                <span class="plan-period">/ mes</span>
+              </div>
+              <span class="plan-billing-note">Facturación mensual · Sin permanencia</span>
+            </div>
+            <ul class="plan-features-list">
+              <li>Planificación semanal en TrainingPeaks o PDF</li>
+              <li>Ajustes ilimitados según sensaciones y carga</li>
+              <li>Análisis biomecánico en vídeo de tu técnica</li>
+              <li>Pautas de fuerza funcional y nutrición</li>
+              <li>Contacto directo por WhatsApp con el entrenador</li>
+            </ul>
+            <a href="suscripcion.html?plan=rendimiento&ciclo=mensual" class="btn btn-primary btn-block plan-cta-btn">Suscribirme a Rendimiento</a>
+          </article>
+
+          <!-- Plan Élite -->
+          <article class="plan-card" data-plan="elite">
+            <span class="plan-tag">Alto Rendimiento &amp; Oposiciones</span>
+            <h3 class="plan-name">Plan Élite &amp; Oposiciones</h3>
+            <p class="plan-tagline">Control diario y máximo detalle para marcas exigentes u oposiciones.</p>
+            <div class="plan-price-block">
+              <div class="plan-price-row">
+                <span class="plan-amount">89 €</span>
+                <span class="plan-period">/ mes</span>
+              </div>
+              <span class="plan-billing-note">Facturación mensual · Sin permanencia</span>
+            </div>
+            <ul class="plan-features-list">
+              <li>Revisión diaria de métricas (ritmo, pulso, potencia)</li>
+              <li>Videollamada semanal o sesión en pista</li>
+              <li>Test cronometrados periódicos y baremos oficiales</li>
+              <li>Estrategia integral de Maratón u Oposición</li>
+              <li>Soporte prioritario 7 días a la semana</li>
+            </ul>
+            <a href="suscripcion.html?plan=elite&ciclo=mensual" class="btn btn-outline btn-block plan-cta-btn">Suscribirme al Plan Élite</a>
+          </article>
         </div>
       </div>
     </section>
@@ -165,6 +282,7 @@
           <li><a href="quien-soy.html">Quién Soy</a></li>
           <li><a href="servicios.html">Servicios</a></li>
           <li><a href="calculadora.html">Calculadora de Ritmos</a></li>
+          <li><a href="suscripcion.html">Suscripción Online</a></li>
           <li><a href="registro.html">Inscripción</a></li>
         </ul>
       </div>
@@ -195,6 +313,7 @@
   </footer>
 
   <!-- Scripts -->
+  <script src="js/subscription.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

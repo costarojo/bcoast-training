@@ -34,6 +34,9 @@ Sitio web moderno, limpio y totalmente responsivo desarrollado para el proyecto 
     - Scroll spy para iluminar la sección activa en el menú al desplazarse.
     - Validación client-side de formularios (nombre, email con RegExp, teléfono, selección de objetivo y aceptación de términos).
     - Feedback interactivo con estado de carga (spinner) y confirmación dinámica con resumen de la inscripción sin recargar la página.
+  - **Módulo de Suscripciones (`js/subscription.js`)**:
+    - Conmutador mensual / trimestral (con descuento del 15%) en `servicios.html`.
+    - Flujo de alta y pre-checkout en `suscripcion.html` con resumen en tiempo real, preselección por URL (`?plan=...&ciclo=...&objetivo=...`), validación de formulario y punto de enlace `PAYMENT_GATEWAY_CONFIG` / `window.BcoastCheckout.initiatePayment()` preparado para conectar Stripe, Redsys o PayPal.
 
 ---
 
@@ -43,11 +46,19 @@ Sitio web moderno, limpio y totalmente responsivo desarrollado para el proyecto 
 proyecto/
 ├── css/
 │   └── style.css          # Estilos generales, layout, responsive y componentes
+├── imagenes/              # Recursos gráficos de atletismo y perfil
 ├── js/
 │   ├── calculator.js      # Lógica matemática de tiempos, ritmos y tabla de pasos
-│   └── main.js            # Navegación móvil, validaciones y control del formulario
-├── index.html             # Estructura principal de la web
+│   ├── main.js            # Navegación móvil, validaciones y control del formulario
+│   └── subscription.js    # Gestión de planes, tarifas y pre-checkout para pasarela
+├── index.html             # Página de inicio
+├── quien-soy.html         # Información del entrenador
+├── servicios.html         # Programas deportivos y tarifas de suscripción
+├── calculadora.html       # Calculadora de tiempos y ritmos
+├── suscripcion.html       # Suscripción online y pre-checkout
+├── registro.html          # Formulario de consulta / inscripción
 └── README.md              # Documentación técnica del proyecto
+```
 💻 Cómo Visualizarlo
 Abrir directamente el archivo index.html en cualquier navegador web moderno (Google Chrome, Mozilla Firefox, Microsoft Edge, Safari).
 
