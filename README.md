@@ -55,6 +55,7 @@ proyecto/
 ├── quien-soy.html         # Información del entrenador
 ├── servicios.html         # Programas deportivos y tarifas de suscripción
 ├── calculadora.html       # Calculadora de tiempos y ritmos
+├── testimonios.html       # Experiencias y resultados reales de atletas
 ├── suscripcion.html       # Suscripción online y pre-checkout
 ├── registro.html          # Formulario de consulta / inscripción
 └── README.md              # Documentación técnica del proyecto
